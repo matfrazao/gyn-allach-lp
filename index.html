@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Gynäkologische Gemeinschaftspraxis Gyn-Allach – Dr. Christine Kern und Iris Heinzmann. Fachärztinnen für Frauenheilkunde und Geburtshilfe in München-Allach.">
+  <title>Gyn-Allach | Gynäkologische Gemeinschaftspraxis München</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+  <script src="components.js" defer></script>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo-area">
+        <img src="assets/Logo_Gyn_Allach_wbg.png" alt="Gyn-Allach">
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#team">Team</a>
+        <a href="leistungen.html">Leistungen</a>
+        <a href="zuweiser.html">Zuweisende Ärzte</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+      <a href="https://webtermin.medatixx.de/#/b5cbb696-791a-44e2-96c0-71c302f217be/search" target="_blank"
+        rel="noopener" class="btn-termin">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <rect x="3" y="4" width="18" height="18" rx="2" />
+          <line x1="16" y1="2" x2="16" y2="6" />
+          <line x1="8" y1="2" x2="8" y2="6" />
+          <line x1="3" y1="10" x2="21" y2="10" />
+        </svg>
+        Online-Termin
+      </a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menü">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mob-close" id="mobClose">✕</button>
+    <a href="#home" onclick="closeMob()">Home</a>
+    <a href="#team" onclick="closeMob()">Team</a>
+    <a href="leistungen.html" onclick="closeMob()">Leistungen</a>
+    <a href="zuweiser.html" onclick="closeMob()">Zuweisende Ärzte</a>
+    <a href="#kontakt" onclick="closeMob()">Kontakt</a>
+    <a href="https://webtermin.medatixx.de/#/b5cbb696-791a-44e2-96c0-71c302f217be/search" target="_blank" rel="noopener"
+      class="btn-primary" onclick="closeMob()">Online-Termin buchen</a>
+  </div>
+
+  <!-- VITA MODAL -->
+  <div class="vita-overlay" id="vitaModal" role="dialog" aria-modal="true" aria-label="Vita Dr. Christine Kern">
+    <div class="vita-panel">
+      <div class="vita-header">
+        <div>
+          <h2>Dr. med. Christine Kern</h2>
+          <p>Fachärztin für Frauenheilkunde und Geburtshilfe</p>
+        </div>
+        <button class="vita-close" onclick="ModalManager.closeAll()" aria-label="Schließen">✕</button>
+      </div>
+      <div class="vita-body">
+        <div class="vita-col">
+          <h4>Persönliches &amp; Studium</h4>
+          <div class="vita-entry">
+            <div class="vita-year">Geburtsort</div>
+            <div class="vita-text">Hof/Saale (Oberfranken)</div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">Familie</div>
+            <div class="vita-text">Verheiratet, 1 Sohn (Vincent Gabriel, geb. Juli 2011)</div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">Abitur 1993</div>
+            <div class="vita-text">Jean-Paul-Gymnasium Hof/Saale · Staatsstipendium</div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">1993 – 2000</div>
+            <div class="vita-text">Medizinstudium an der Friedrich-Alexander-Universität Erlangen-Nürnberg</div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">09/2000</div>
+            <div class="vita-text">Promotion über immunhistochemische Prognosemarker (Ki-67 und p53) an
+              Kopf-Hals-Tumoren</div>
+          </div>
+          <h4 style="margin-top:1.5rem">Beruflicher Werdegang</h4>
+          <div class="vita-entry">
+            <div class="vita-year">2000 – 2006</div>
+            <div class="vita-text">Assistenzärztin, Frauenklinik Klinikum Bamberg (Prof. Dr. von Hugo)</div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">seit 01/2006</div>
+            <div class="vita-text">Fachärztin für Frauenheilkunde und Geburtshilfe</div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">01/2006 – 06/2006</div>
+            <div class="vita-text">Funktionsoberärztin, Frauenklinik Klinikum Bamberg</div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">07/2006 – 06/2015</div>
+            <div class="vita-text">Oberärztin, Frauenklinik Rotkreuzklinikum München (Taxisstraße)</div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">07/2015</div>
+            <div class="vita-text">Niederlassung in eigener Praxis München-Allach (Gemeinschaftspraxis mit Iris
+              Heinzmann) · Belegärztin Frauenklinik München-West</div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">11/2014 &amp; 4/2019</div>
+            <div class="vita-text">Zertifizierung &amp; Re-Zertifizierung als Senior-Mammaoperateur (Deutsche
+              Krebsgesellschaft, Onkozert)</div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">1/2019</div>
+            <div class="vita-text">Vorstand des Münchner Brust-Kompetenz-Zentrums (MBKZ e.V.)</div>
+          </div>
+        </div>
+        <div class="vita-col">
+          <h4>Mitgliedschaften</h4>
+          <div class="vita-entry">
+            <div class="vita-year">seit 05/2007</div>
+            <div class="vita-text">NOGGO (Nord-Ost-Deutsche Gesellschaft für Gynäkologische Onkologie)</div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">seit 10/2008</div>
+            <div class="vita-text">Projektgruppe Mammakarzinom, Tumorzentrum München (Co-Autorin Tumor-Manual)</div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">seit 01/2009</div>
+            <div class="vita-text">Projektgruppe Maligne Ovarialtumoren, Tumorzentrum München</div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">seit 06/2009</div>
+            <div class="vita-text">DMG (Deutsche Menopausen-Gesellschaft)</div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">seit 01/2010</div>
+            <div class="vita-text">DGGG (Deutsche Gesellschaft für Gynäkologie und Geburtshilfe)</div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">seit 11/2014</div>
+            <div class="vita-text">AGE (Arbeitsgemeinschaft für Gynäkologische Endoskopie)</div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">seit 7/2015</div>
+            <div class="vita-text">MBKZ e.V. – Interdisziplinäre Tumorkonferenz mit regelmäßigen Fallbesprechungen</div>
+          </div>
+          <h4 style="margin-top:1.5rem">Fortbildungen</h4>
+          <div class="vita-entry">
+            <div class="vita-year">12/2004</div>
+            <div class="vita-text">Urogynäkologischer Intensivkurs</div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">03/2005</div>
+            <div class="vita-text">Intensivkurs für klinische Endokrinologie und Reproduktionsmedizin</div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">02/2012</div>
+            <div class="vita-text">Qualifikation zur fachgebundenen genetischen Beratung</div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">11/2014</div>
+            <div class="vita-text">Herbst-Tutorium Progressive Endoskopie – Mikroinvasive Chirurgie (MIC II)</div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">9/2019</div>
+            <div class="vita-text">Masterclass Senologie (Rekonstruktive Mammachirurgie)</div>
+          </div>
+          <h4 style="margin-top:1.5rem">Tätigkeitsschwerpunkte</h4>
+          <div class="vita-entry">
+            <div class="vita-text">Operative Gynäkologie · Gynäkologische Onkologie · Brustchirurgie inkl.
+              onkoplastischer Operationen · Mikroinvasive gynäkologische Chirurgie · Kolposkopie · Schwangerenbetreuung
+              · Kreißsaaltätigkeit</div>
+          </div>
+        </div>
+      </div>
+      <button class="vita-back-btn" onclick="ModalManager.closeAll()">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <polyline points="15 18 9 12 15 6" />
+        </svg>
+        Zurück zur Team-Übersicht
+      </button>
+    </div>
+  </div>
+
+  <!-- IMPRESSUM MODAL -->
+  <div class="vita-overlay" id="impressumModal" role="dialog" aria-modal="true" aria-label="Impressum">
+    <div class="vita-panel">
+      <div class="vita-header">
+        <div>
+          <h2>Impressum</h2>
+          <p>Pflichtangaben nach § 5 Telemediengesetz</p>
+        </div>
+        <button class="vita-close" onclick="ModalManager.closeAll()" aria-label="Schließen">✕</button>
+      </div>
+      <div class="vita-body">
+        <div class="vita-col">
+          <h4>Praxisangaben</h4>
+          <div class="vita-entry">
+            <div class="vita-text">
+              <strong>Gynäkologische Gemeinschaftspraxis</strong><br>
+              Dr. Christine Kern & Iris Heinzmann<br>
+              Eversbuschstraße 129a · 80999 München
+            </div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">Kontakt</div>
+            <div class="vita-text">
+              Tel: 089 / 812 26 26<br>
+              Fax: 089 / 89 22 40 91<br>
+              E-Mail: <a href="mailto:info@gyn-allach.de" style="color:var(--rose)">info@gyn-allach.de</a>
+            </div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">Gesetzliche Berufsbezeichnung</div>
+            <div class="vita-text">
+              Dr. Christine Kern, Ärztin (Bundesrepublik Deutschland)<br>
+              Iris Heinzmann, Ärztin (Bundesrepublik Deutschland)
+            </div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">Inhaltlich verantwortlich</div>
+            <div class="vita-text">Dr. Christine Kern / Iris Heinzmann</div>
+          </div>
+        </div>
+        <div class="vita-col">
+          <h4>Aufsichtsbehörden & Rechtliches</h4>
+          <div class="vita-entry">
+            <div class="vita-year">Zuständige Ärztekammer</div>
+            <div class="vita-text">
+              <strong>Bayerische Landesärztekammer (BLÄK)</strong><br>
+              Mühlbaurstraße 16 · 81677 München<br>
+              Web: <a href="https://www.blaek.de" target="_blank" style="color:var(--rose)">www.blaek.de</a>
+            </div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">Kassenärztliche Vereinigung</div>
+            <div class="vita-text">
+              <strong>Kassenärztliche Vereinigung Bayerns (KVB)</strong><br>
+              Web: <a href="https://www.kvb.de" target="_blank" style="color:var(--rose)">www.kvb.de</a>
+            </div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">Berufsrechtliche Regelungen</div>
+            <div class="vita-text">
+              Die Berufsordnung für die Ärzte Bayerns ist über die Internetseiten der BLÄK zugänglich.
+            </div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-text">
+              <a href="#datenschutz" onclick="ModalManager.closeAll()" style="font-weight:600; color:var(--text-dark)">→
+                Datenschutz</a><br>
+              <a href="#" style="font-weight:600; color:var(--text-dark)">→ Haftungsausschluss</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="padding: 0 2.5rem 2.5rem; font-size: 0.75rem; color: var(--text-muted); line-height: 1.4;">
+        <strong>DESIGN & UMSETZUNG:</strong> www.heimlichtrainierer.net | silke hoerl<br>
+        <strong>FOTOS:</strong> www.heimlichtrainierer.net | silke hoerl
+      </div>
+
+    </div>
+  </div>
+
+  <!-- JOBS MODAL -->
+  <div class="vita-overlay" id="jobsModal" role="dialog" aria-modal="true" aria-label="Stellenangebote">
+    <div class="vita-panel">
+      <div class="vita-header">
+        <div>
+          <h2>Stellenangebote</h2>
+          <p>Werden Sie Teil unseres Teams!</p>
+        </div>
+        <button class="vita-close" onclick="ModalManager.closeAll()" aria-label="Schließen">✕</button>
+      </div>
+      <div class="vita-body">
+        <div class="vita-col">
+          <h4>Wir suchen Sie!</h4>
+          <div class="vita-entry">
+            <div class="vita-year">Position</div>
+            <div class="vita-text">
+              <strong>MFA – Medizinische Fachangestellte (m/w/d)</strong><br>
+              Ab sofort in Vollzeit, Teilzeit oder auf Minijob-Basis.
+            </div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">Über uns</div>
+            <div class="vita-text">
+              Wir sind eine zukunftsorientierte, wachsende Gemeinschaftspraxis mit einem breiten Behandlungsspektrum.
+              Ein freundlicher und einfühlsamer Umgang mit unseren Patientinnen ist das Herzstück unserer Arbeit.
+            </div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">Was wir Ihnen bieten</div>
+            <div class="vita-text">
+              • Angenehmes Betriebsklima in einem aufgeschlossenen Team<br>
+              • Flexible Arbeitszeitgestaltung<br>
+              • Überdurchschnittliches Gehalt<br>
+              • Attraktive Zusatzleistungen
+            </div>
+          </div>
+        </div>
+        <div class="vita-col">
+          <h4>Ihr Profil & Kontakt</h4>
+          <div class="vita-entry">
+            <div class="vita-year">Das bringen Sie mit</div>
+            <div class="vita-text">
+              • Freude am Beruf & Kommunikationsfähigkeit<br>
+              • Sehr gute Deutschkenntnisse<br>
+              • Motivation und Lernbereitschaft<br>
+              • Vorerfahrungen im medizinischen Bereich (willkommen, aber keine Voraussetzung)
+            </div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-year">Interessiert?</div>
+            <div class="vita-text">
+              Wir freuen uns auf Ihre Bewerbung! Senden Sie uns Ihre Unterlagen per E-Mail oder Post.
+            </div>
+          </div>
+          <div class="vita-entry">
+            <div class="vita-text">
+              <strong>E-Mail:</strong> <a href="mailto:info@gyn-allach.de"
+                style="color:var(--rose)">info@gyn-allach.de</a><br>
+              <strong>Post:</strong> Eversbuschstraße 129a, 80999 München
+            </div>
+          </div>
+          <div class="vita-entry" style="border:none; margin-top:1rem;">
+            <div class="vita-text" style="font-style: italic;">
+              Dr. Christine Kern & Iris Heinzmann
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="vita-back-btn" onclick="ModalManager.closeAll()">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <polyline points="15 18 9 12 15 6" />
+        </svg>
+        Schließen
+      </button>
+    </div>
+  </div>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- HERO / HOME -->
+    ca<div class="hero-wrap page-wrap" id="home">
+      <div class="hero-banner fade-up">
+        <!-- CARD 1: Foto + Name Dr. Kern -->
+        <div class="hero-card-photo">
+          <img src="assets/Foto-Kern-Heinzmann.png" alt="Dr. Kern & Dr. Heinzmann">
+          <div class="hero-photo-label">
+            <strong>Dr. Christine Kern</strong>
+            <span>Fachärztin für Frauenheilkunde und Geburtshilfe</span>
+          </div>
+        </div>
+        <!-- CARD 2: Infos + CTA -->
+        <div class="hero-card-info">
+          <p class="hero-practice-tag">Gynäkologische Gemeinschaftspraxis · München-Allach</p>
+          <h1>Dr. Christine Kern<br>&amp; Iris Heinzmann</h1>
+          <h2>Fachärztinnen für Frauenheilkunde und Geburtshilfe</h2>
+          <p>Als ehemalige Oberärztinnen der Frauenklinik am Rotkreuzklinikum München bieten wir kompetente Beratung,
+            Diagnostik und Therapie auf höchstem medizinischen Niveau.</p>
+          <p>Ein respektvoller Umgang und ausreichend Zeit für jede Patientin sind uns äußerst wichtig.</p>
+          <div class="hero-cta-row">
+            <a href="https://webtermin.medatixx.de/#/b5cbb696-791a-44e2-96c0-71c302f217be/search" target="_blank"
+              rel="noopener" class="btn-primary">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+              Termin buchen
+            </a>
+            <a href="#team" class="btn-outline">Unser Team</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TEAM SECTION -->
+    <section class="team-section" id="team">
+      <div class="page-wrap">
+        <div class="section-label fade-up">Unser Team</div>
+        <div
+          style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem; margin-bottom: 1rem;">
+          <h2 class="section-title fade-up" style="margin-bottom: 0;">Die Ärztinnen &amp; Mitarbeiterinnen</h2>
+          <button class="btn-primary fade-up" onclick="ModalManager.open('jobsModal')"
+            style="padding: 0.5rem 1.2rem; font-size: 0.8rem;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="8.5" cy="7" r="4"></circle>
+              <line x1="20" y1="8" x2="20" y2="14"></line>
+              <line x1="17" y1="11" x2="23" y2="11"></line>
+            </svg>
+            Wir stellen ein!
+          </button>
+        </div>
+
+        <!-- Ärztinnen -->
+        <div class="cat-header fade-up">
+          <div class="cat-pill">Ärztinnen</div>
+          <div class="cat-line"></div>
+        </div>
+        <div class="staff-grid" id="aerztinnen-grid">
+          <!-- filled by JS -->
+        </div>
+
+        <!-- MFA Team -->
+        <div class="cat-header fade-up" style="margin-top:1rem">
+          <div class="cat-pill">Medizinisches Fachpersonal</div>
+          <div class="cat-line"></div>
+        </div>
+        <div class="staff-grid" id="mfa-grid">
+          <!-- filled by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAKT SECTION -->
+    <section class="section-block" id="kontakt" style="background: white;">
+      <div class="page-wrap">
+        <div class="section-label fade-up">Anfahrt & Kontakt</div>
+        <h2 class="section-title fade-up">Wir sind für Sie da</h2>
+        <p class="section-sub fade-up">Haben Sie Fragen oder möchten Sie einen Termin vereinbaren? Kontaktieren Sie uns
+          gerne telefonisch oder per E-Mail.</p>
+
+        <div class="kontakt-grid fade-up">
+          <div class="map-container">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2660.111440073238!2d11.455648876800045!3d48.185340671309786!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479e766f7f0c977d%3A0x6a21356f109b0b1d!2sEversbuschstra%C3%9Fe%20129a%2C%2080999%20M%C3%BCnchen!5e0!3m2!1sde!2sde!4v1711623838237!5m2!1sde!2sde"
+              width="100%" height="560" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+          <div class="glass" style="padding: 2.5rem;">
+            <p>
+              <strong
+                style="font-family: var(--font-serif); font-size: 2.4rem; margin-bottom: 1rem; color: #B0115E;">Kontaktinformationen</strong>
+            </p>
+            <p style="margin-bottom: 1.5rem;"><strong>Gynäkologische Gemeinschaftspraxis</strong><br>
+              Eversbuschstraße 129 a<br>80999 München-Allach</p>
+
+            <div style="display: flex; flex-direction: column; gap: 1rem;">
+              <div style="display: flex; align-items: center; gap: 10px;">
+                <div class="btn-outline">
+                  <span class="material-symbols-outlined" style="color:var(--rose)">call</span>
+                  <span>089 / 812 26 26</span>
+                </div>
+              </div>
+              <div style="display: flex; align-items: center; gap: 10px;">
+                <a class="btn-outline" href="mailto:info@gyn-allach.de"
+                  style="color: var(--rose); font-weight: 500;"><span class="material-symbols-outlined"
+                    style="color:var(--rose)">mail</span>info@gyn-allach.de</a>
+              </div>
+            </div>
+            <div style="margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--gray-100);">
+              <div>
+                <h3 style="font-family: var(--font-serif); font-size: 1.5rem; color: #B0115E;">Mit dem MVV</h3>
+              </div>
+              <p style=" color: var(--text-muted); font-size: 0.95rem;">
+                Die S-Bahn-Linie S2 Richtung Petershausen fährt in nur 14 Minuten vom Hauptbahnhof bis zur Haltestelle
+                Allach.
+
+                Von dort sind es 900 m zu Fuß via Vesaliusstraße/Eversbuschstraße oder mit dem Bus 164 Richtung
+                Westfriedhof, 2 Stationen bis Eversbuschstraße.
+
+
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo"><img src="assets/Logo_Gyn_Allach_wbg.png" alt="Gyn-Allach"></div>
+        <p>Gynäkologische Gemeinschaftspraxis<br>Dr. Christine Kern &amp; Iris Heinzmann<br>Fachärztinnen für
+          Frauenheilkunde und Geburtshilfe</p>
+      </div>
+      <div class="footer-col">
+        <h4>Sprechzeiten</h4>
+        <p><span>Mo, Di, Do</span> · 09–13 &amp; 15–19 Uhr</p>
+        <p><span>Mittwoch</span> · 08–14 Uhr</p>
+        <p><span>Freitag</span> · 09–13 Uhr</p>
+        <p><span>Samstag</span> · 1× monatlich</p>
+        <p style="margin-top:0.5rem;font-style:italic;font-size:0.82rem">Privatsprechstunde tägl. n.
+          Vereinbarung<br>Tel. 089 / 812 83 23</p>
+      </div>
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <p><a href="tel:+4989812626">Tel: 089 / 812 26 26</a></p>
+        <p><a href="mailto:info@gyn-allach.de">info@gyn-allach.de</a></p>
+        <p>Eversbuschstraße 129 a<br>80999 München-Allach</p>
+        <p style="margin-top:0.75rem"><a
+            href="https://webtermin.medatixx.de/#/b5cbb696-791a-44e2-96c0-71c302f217be/search" target="_blank"
+            rel="noopener" style="color:var(--rose-light);font-weight:600">→ Online-Termin buchen</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="leistungen.html">Leistungen</a></li>
+          <li><a href="zuweiser.html">Zuweisende Ärzte</a></li>
+          <li><a href="javascript:void(0)" onclick="ModalManager.open('impressumModal')">Impressum</a></li>
+          <li><a href="#datenschutz">Datenschutz</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Gyn-Allach · Gynäkologische Gemeinschaftspraxis München-Allach</p>
+      <div class="footer-legal">
+        <a href="javascript:void(0)" onclick="ModalManager.open('impressumModal')">Impressum</a>
+        <a href="#datenschutz">Datenschutzerklärung</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* ── DATA: Team als Objekte ── */
+    const TEAM = {
+      aerztinnen: [
+        {
+          name: "Dr. med. Christine Kern",
+          role: "Fachärztin · Frauenheilkunde & Geburtshilfe",
+          photo: "assets/Kern2.png",
+          vita: true,
+          bio: "Ehemalige Oberärztin, Rotkreuzklinikum München"
+        },
+        {
+          name: "Iris Heinzmann",
+          role: "Fachärztin · Frauenheilkunde & Geburtshilfe",
+          photo: "assets/Heinzmann.png",
+          vita: false,
+          bio: "Ehemalige Oberärztin, Rotkreuzklinikum München"
+        },
+        {
+          name: "Dr. med. Michaela Regidor",
+          role: "Fachärztin · Frauenheilkunde & Geburtshilfe",
+          photo: "assets/Michaela-Regidor.png",
+          vita: false,
+          bio: "Gynäkologie & Geburtshilfe"
+        },
+        {
+          name: "Dr. med. Thuy Phan-Brehm",
+          role: "Fachärztin · Frauenheilkunde & Geburtshilfe",
+          photo: "assets/tuy_new.png",
+          vita: false,
+          bio: "Gynäkologie & Geburtshilfe"
+        }
+      ],
+      mfa: [
+        {
+          name: "Xenia Stumpe",
+          role: "Praxismanagerin & Hygienefachkraft",
+          photo: "assets/xenia_stumpe.png"
+        },
+        {
+          name: "Julia Blank",
+          role: "MFA",
+          photo: "assets/julia_n.png"
+        },
+        {
+          name: "Sarah Adlouni",
+          role: "ZFA",
+          photo: "assets/sarah.png"
+        },
+        {
+          name: "Ekatarina Grigorenko",
+          role: "Auszubildende (MFA)",
+          photo: "assets/ekaterina.png"
+        },
+        {
+          name: "Melanie Bachbauer",
+          role: "Medizinische Hilfskraft",
+          photo: "assets/melanie-bachbauer.png"
+        },
+        {
+          name: "Johanna Kowak",
+          role: "OP-Schwester",
+          photo: "assets/johanna-kowak.png"
+        },
+        {
+          name: "Vanessa Rösch",
+          role: "MFA / Administration",
+          photo: "assets/Vanessa-Roesch.png"
+        },
+        {
+          name: "Livia Vit",
+          role: "Auszubildende (MFA)",
+          photo: "assets/livia-new.png"
+        },
+        {
+          name: "Heike Eckardt",
+          role: "Medizinische Hilfskraft",
+          photo: "assets/Kirsche_t.png"
+        },
+        {
+          name: "Claudia Edlinger",
+          role: "Administration",
+          photo: "assets/Kirsche_t.png"
+        }
+      ]
+    };
+
+    /* ── RENDER GRID ── */
+    function buildCard(person, isArzt) {
+      const vitaBtn = (isArzt && person.vita)
+        ? `<button class="vita-link" onclick="ModalManager.open('vitaModal')">Vita</button>`
+        : '';
+      return `
+    <div class="staff-card${isArzt ? ' is-arzt' : ''}">
+      <div class="staff-photo">
+        <img src="${person.photo}" alt="${person.name}" loading="lazy"
+          onerror="this.parentElement.style.background='linear-gradient(145deg,#f5dde9,#e8c0d4)'">
+      </div>
+      <div class="staff-info">
+        <div class="staff-name">${person.name}</div>
+        <div class="staff-role">${person.role}</div>
+        ${vitaBtn}
+      </div>
+    </div>`;
+    }
+
+    document.getElementById('aerztinnen-grid').innerHTML =
+      TEAM.aerztinnen.map(p => buildCard(p, true)).join('');
+    document.getElementById('mfa-grid').innerHTML =
+      TEAM.mfa.map(p => buildCard(p, false)).join('');
+
+    /* ── MOBILE MENU ── */
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => { mobileMenu.classList.toggle('open'); });
+    document.getElementById('mobClose').addEventListener('click', closeMob);
+    function closeMob() { mobileMenu.classList.remove('open'); }
+
+    /* ── NAV SCROLL FX ── */
+    window.addEventListener('scroll', () => {
+      const nav = document.getElementById('navbar');
+      nav.style.boxShadow = window.scrollY > 50
+        ? '0 4px 20px rgba(176,17,94,0.15)'
+        : '0 2px 12px rgba(176,17,94,0.1)';
+    });
+
+    /* ── FADE UP ── */
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); observer.unobserve(e.target); } });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+  </script>
+</body>
+
+</html>
